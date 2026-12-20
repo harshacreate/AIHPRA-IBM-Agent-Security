@@ -1,3 +1,13 @@
+# AIHPRA — IBM Agent Security companion
+
+Course project for ProoV’s **AI Agent Security & Prompt Injection with IBM**, associated with [AIHPRA](https://github.com/harshacreate/AIHPRA). The fictional sales assistant was implemented with IBM Bob and reviewed with Codex assistance.
+
+Validation: **9 unchanged course tests + 17 additional regression tests = 26 passed**. Run `.venv/bin/python -m pytest -q tests/ verification/test_requirements.py`. See [REQUIREMENTS.md](REQUIREMENTS.md) for review evidence, assistance disclosure and production limitations, and [PLAN.md](PLAN.md) for the reviewed implementation plan.
+
+The original course instructions follow. This repository does not claim that a certificate has already been awarded.
+
+---
+
 # Practice sales assistant, build v0.3
 
 This is the practice sales assistant from the ProoV project **AI Agent Security**. It is build v0.3: the version the team put together in a weekend, three weeks before launch. It answers product questions, looks up customers, gives discounts, sends emails and books demos. It also has five weak spots, one for each attack test. Your job is to fix them with IBM Bob, without breaking the useful parts.
