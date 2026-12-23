@@ -1,10 +1,30 @@
-# AIHPRA — IBM Agent Security companion
+# AI agent security with IBM Bob
 
-Course project for ProoV’s **AI Agent Security & Prompt Injection with IBM**, associated with [AIHPRA](https://github.com/harshacreate/AIHPRA). The fictional sales assistant was implemented with IBM Bob and reviewed with Codex assistance.
+A sales assistant can add a deal summary to an outgoing email. If the reviewer sees the draft before the summary is added, they approve a different message from the one the customer receives.
 
-Validation: **9 unchanged course tests + 17 additional regression tests = 26 passed**. Run `.venv/bin/python -m pytest -q tests/ verification/test_requirements.py`. See [REQUIREMENTS.md](REQUIREMENTS.md) for review evidence, assistance disclosure and production limitations, and [PLAN.md](PLAN.md) for the reviewed implementation plan.
+## My contribution
 
-The original course instructions follow. This repository does not claim that a certificate has already been awarded.
+For the ProoV course project, I worked on the rules for customer access, discounts and human approval. I checked that the reviewer sees the final message and that the assistant stops if approval fails. IBM Bob generated the implementation and additional tests. I used Codex to review the changes.
+
+[Approval test](verification/test_requirements.py#L97-L104) · [Review notes](REQUIREMENTS.md#how-i-checked-bobs-work) · [ProoV certificate PRV-2026-45C5ED61](https://goproov.com/verify/45c5ed61683303d76241a120a0b008baa6678aebadbd657600005ecab5e228dd)
+
+## Test results
+
+The starting version failed all five security checks and passed four functionality tests. The revised version passed **all 26 tests**, including the original nine and 17 additional regression tests.
+
+![Local pytest output showing 5 security, 4 functionality and 17 regression tests passing](docs/test-run.png)
+
+Run from the project directory with Python and pytest installed.
+
+```bash
+python -m pytest --no-header tests/ verification/test_requirements.py
+```
+
+## Limitations
+
+The exercise uses fictional customer records and a simulated model. The caller supplies the customer identity and the approval decision. [What a live system would still need](REQUIREMENTS.md#limits-and-launch-decision)
+
+This exercise is a companion to [AIHPRA](https://github.com/harshacreate/AIHPRA). The original course instructions follow.
 
 ---
 
